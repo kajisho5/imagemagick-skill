@@ -439,7 +439,7 @@ The workflow then:
 1. bumps `package.json`, `.claude-plugin/plugin.json` and `docs/contract.md`
 2. writes the `CHANGELOG.md` section
 3. tags the release and publishes a GitHub Release
-4. publishes to npm with provenance, when an `NPM_TOKEN` secret exists
+4. publishes to npm with provenance, through npm trusted publishing (no stored npm token)
 
 The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
