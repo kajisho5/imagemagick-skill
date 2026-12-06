@@ -100,8 +100,8 @@ Releases are automatic: a PR does not need to touch `package.json`, `docs/contra
    "Unreleased" notes into a new section with the merged PR titles, and pushes that
    commit to `main`;
 3. tags `vX.Y.Z`, publishes a GitHub Release with that CHANGELOG section, and publishes
-   to npm with provenance when the `NPM_TOKEN` secret exists (without it, only the npm
-   step is skipped).
+   to npm with provenance through npm trusted publishing, with no stored npm token (if npm
+   refuses it, the tag and GitHub Release still stand and only the npm step fails).
 
 A PR may bump `package.json` by hand and write its own CHANGELOG section instead; that
 version is then used as-is. A **major** version is only ever such a hand-made bump.
